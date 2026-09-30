@@ -1,0 +1,33 @@
+CMakeLists.txt
+  s_4d0713bf736e2b::t_4434744ef835ef 71-87
+README.md
+  s_4d0713bf736e2b::t_bbd0bd411cb615 42-64,274-279
+src/DownloadController.cc
+  s_4d0713bf736e2b::t_c118acd0ff500a 2,132,154,183,202,216,221,232,237,244,248,263,267,273,281,290,296
+src/PublicPath.h
+  s_4d0713bf736e2b::t_ed292cae67eb35 1-14
+src/WebAuth.cc
+  s_4d0713bf736e2b::t_0d184b262233e0 2,26,28-29,88,95
+tests/nginx-prefix.conf
+  s_4d0713bf736e2b::t_ec6297e344acab 5-6,10
+tests/task_response.cc
+  s_4d0713bf736e2b::t_b160b4b6fe66fc 1-17
+tests/web_auth.py
+  s_4d0713bf736e2b::t_f518ac739df1f2 27-29,57,76-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6f8ce93305f1f583005f1d5750c558fbaadd083c",
+  "prompts": {},
+  "sessions": {
+    "s_4d0713bf736e2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c34e-c9b5-7232-9c91-4509ef4a568b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    }
+  }
+}
