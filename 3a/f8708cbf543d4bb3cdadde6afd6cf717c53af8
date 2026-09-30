@@ -1,0 +1,116 @@
+.gitignore
+  h_ca6cbfb8c3448e 1-5
+.dockerignore
+  s_b895c3e41c37ad::t_50ef2a58e5bb5f 1-17
+.gitattributes
+  s_b895c3e41c37ad::t_b8ff0358e183f0 1-4
+CMakeLists.txt
+  s_221b0f4ef6c7ed::t_32f1c3bd71fccc 1-70
+data/log/sdk/SdkLog_1_W.log
+  s_85926cae42fbb5::t_482655373ed0e9 1-3
+docker-compose.yml
+  s_221b0f4ef6c7ed::t_ae305b2c3bfa5b 1-36
+src/ApiResponse.h
+  s_b895c3e41c37ad::t_0ac52525445381 1-30
+src/DownloadController.cc
+  s_b895c3e41c37ad::t_05a8f174e6a354 1-341
+src/DownloadController.h
+  s_b895c3e41c37ad::t_f59121a764716d 1-39
+src/DownloadTask.h
+  s_b895c3e41c37ad::t_a639f6a90dfd12 1-58
+src/HikSdk.cc
+  s_b895c3e41c37ad::t_77674fa856bf52 1-140
+src/HikSdk.h
+  s_b895c3e41c37ad::t_25c68ecb60f158 1-36
+src/TaskManager.cc
+  s_b895c3e41c37ad::t_3f86c0b5bd58aa 1-437
+src/TaskManager.h
+  s_b895c3e41c37ad::t_622d271bdf8aa7 1-73
+src/TimeUtils.cc
+  s_b895c3e41c37ad::t_6156ed14d05131 1-108
+src/TimeUtils.h
+  s_b895c3e41c37ad::t_7dfc452e9765eb 1-31
+src/WebAuth.cc
+  s_221b0f4ef6c7ed::t_8ab75b25fa20a5 1-110
+tests/nginx-prefix.conf
+  s_221b0f4ef6c7ed::t_95d829fe735968 1-11
+tests/web_auth.py
+  s_221b0f4ef6c7ed::t_877d6e424857b5 1-73
+web/index.html
+  s_85926cae42fbb5::t_e27acb4a1b93b0 1-468
+web/login.html
+  s_85926cae42fbb5::t_71d6e8ac5d7171 1-20
+.env.example
+  h_ca6cbfb8c3448e 1-2
+CLAUDE.md
+  h_ca6cbfb8c3448e 1-63
+Dockerfile
+  h_ca6cbfb8c3448e 1-63
+README.md
+  h_ca6cbfb8c3448e 1-251
+config/config.json
+  h_ca6cbfb8c3448e 1-27
+docker-entrypoint.sh
+  h_ca6cbfb8c3448e 1-31
+src/AppConfig.cc
+  h_ca6cbfb8c3448e 1-116
+src/AppConfig.h
+  h_ca6cbfb8c3448e 1-35
+src/NvrClient.cc
+  h_ca6cbfb8c3448e 1-198
+src/NvrClient.h
+  h_ca6cbfb8c3448e 1-60
+src/WebAuth.h
+  h_ca6cbfb8c3448e 1-5
+src/main.cc
+  h_ca6cbfb8c3448e 1-94
+third_party/include/HCNetSDK_Log_Switch.xml
+  h_ca6cbfb8c3448e 1-12
+third_party/lib/DataType.h
+  h_ca6cbfb8c3448e 1-111
+third_party/lib/DecodeCardSdk.h
+  h_ca6cbfb8c3448e 1-451
+third_party/lib/HCNetSDK.h
+  h_ca6cbfb8c3448e 1-52934
+third_party/lib/plaympeg4.h
+  h_ca6cbfb8c3448e 1-760
+third_party/动态库加载说明.txt
+  h_ca6cbfb8c3448e 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3af8708cbf543d4bb3cdadde6afd6cf717c53af8",
+  "prompts": {},
+  "humans": {
+    "h_ca6cbfb8c3448e": {
+      "author": "henry.qi <henry.qi@jtexpress.com>"
+    }
+  },
+  "sessions": {
+    "s_221b0f4ef6c7ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0ec7b-cb03-79d3-8fc6-956c0ca176fa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_85926cae42fbb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0ec64-2ad3-7e11-9b61-3e322a51d39c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_b895c3e41c37ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7d4a391d-cb22-478c-ab0d-e13d3cc43233",
+        "model": "glm-5.3"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    }
+  }
+}
