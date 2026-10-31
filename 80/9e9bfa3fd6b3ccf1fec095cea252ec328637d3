@@ -1,0 +1,22 @@
+README.md
+  s_1bdbe4445b8e2b::t_0a5e0be43d05eb 289
+Dockerfile
+  s_1bdbe4445b8e2b::t_60afdb74ef75c6 1-3,18,21-22,35-58,62-63,71-75
+  s_1bdbe4445b8e2b::t_b1dff2156adf73 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "809e9bfa3fd6b3ccf1fec095cea252ec328637d3",
+  "prompts": {},
+  "sessions": {
+    "s_1bdbe4445b8e2b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3dbffaef-82b3-4475-8e85-e34ab483a423",
+        "model": "unknown"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    }
+  }
+}
