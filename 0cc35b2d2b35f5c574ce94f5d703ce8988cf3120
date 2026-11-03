@@ -95,7 +95,7 @@ tests/snapshot_pool.cc
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "0cc35b2d2b35f5c574ce94f5d703ce8988cf3120",
+  "base_commit_sha": "c1940beb42128d453c4148b19cd926b5910d1703",
   "prompts": {},
   "sessions": {
     "s_f6dd0b07e325a6": {
