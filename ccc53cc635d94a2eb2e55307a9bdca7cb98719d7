@@ -7,7 +7,7 @@ Dockerfile
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.5",
-  "base_commit_sha": "ccc53cc635d94a2eb2e55307a9bdca7cb98719d7",
+  "base_commit_sha": "809e9bfa3fd6b3ccf1fec095cea252ec328637d3",
   "prompts": {},
   "sessions": {
     "s_1bdbe4445b8e2b": {
