@@ -1,0 +1,37 @@
+src/task/TaskManager.h
+  s_736340d2d38504::t_2e419d1dae1b96 30-32
+README.md
+  s_736340d2d38504::t_0a3c798a589a14 193-194
+src/controller/DownloadController.cc
+  s_736340d2d38504::t_e96bd566052c33 50-52
+tests/service_safety.cc
+  s_736340d2d38504::t_0a407bae00e307 116,118
+  s_736340d2d38504::t_fa0d16289ba008 101-115,117
+tests/task_async.cc
+  s_736340d2d38504::t_bddd8fccf0eb54 4
+  s_736340d2d38504::t_3eba0835f660a5 76
+  s_736340d2d38504::t_474cdd77dc6f58 48-50,52
+  s_736340d2d38504::t_5304f23e3098b4 92-94
+src/task/TaskManager.cc
+  s_736340d2d38504::t_9a2b299cf2661a 15
+  s_736340d2d38504::t_d26b650b6633c1 205-228
+web/index.html
+  s_736340d2d38504::t_e7d65af0a0b99a 348,352-354,364-366,371-373
+  s_736340d2d38504::t_c2b37ffeca8608 123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "c97919de496c1254426ead6cb2f8a34a6b1443c0",
+  "prompts": {},
+  "sessions": {
+    "s_736340d2d38504": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1ec67532-e6c2-4488-91e7-e5c294a03c38",
+        "model": "glm-5.3"
+      },
+      "human_author": "henry.qi <heny.qi@jtexpress.com>"
+    }
+  }
+}
