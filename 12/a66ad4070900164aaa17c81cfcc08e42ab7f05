@@ -1,0 +1,140 @@
+.env.example
+  h_4ba6e213f37271 10
+CLAUDE.md
+  h_4ba6e213f37271 60,65
+CMakeLists.txt
+  h_4ba6e213f37271 12-14,43-51,68,76,98-107,114,119,128,136,141
+Dockerfile
+  h_4ba6e213f37271 21,56
+README.md
+  h_4ba6e213f37271 7,9-19,21,23-33,51,70,74,82,84,89,95,101-102,107,117,125,129,133,135,156,188,197,205,220,225,232,241,263,297,306,338-341,358,362,370
+docker-compose.yml
+  h_4ba6e213f37271 21,39
+src/MediaBridge.h
+  h_4ba6e213f37271 1-37
+src/common/AppConfig.cc
+  h_4ba6e213f37271 130-131
+src/common/AppConfig.h
+  h_4ba6e213f37271 32,46
+src/controller/DownloadController.cc
+  h_4ba6e213f37271 17-36,45,50,62,69,71,79,81,86,97,109,128,132,138,155,161,164
+src/controller/DownloadController.h
+  h_4ba6e213f37271 22,24,26,28,30
+src/controller/HealthController.h
+  h_4ba6e213f37271 13
+src/controller/HistoryController.cc
+  h_4ba6e213f37271 1-65
+src/controller/HistoryController.h
+  h_4ba6e213f37271 1-15
+src/controller/RecordSearchController.h
+  h_4ba6e213f37271 16
+src/controller/RequestParsers.h
+  h_4ba6e213f37271 76,79-80,96-102,104,106-107,114-115,155,159-160,174-179,185
+src/controller/SnapshotController.cc
+  h_4ba6e213f37271 57-67,73,76,102-103,111
+src/controller/SnapshotController.h
+  h_4ba6e213f37271 18
+src/main.cc
+  h_4ba6e213f37271 6,51,82,89-95,98,126
+src/media-engine/MediaBridge.cpp
+  h_4ba6e213f37271 1-94
+src/media-engine/capture/history_capture.cpp
+  h_4ba6e213f37271 1-501
+src/media-engine/capture/history_capture.hpp
+  h_4ba6e213f37271 1-90
+src/media-engine/capture/nearest_osd.hpp
+  h_4ba6e213f37271 1-33
+src/media-engine/capture/realtime_capture.cpp
+  h_4ba6e213f37271 1-72
+src/media-engine/capture/realtime_capture.hpp
+  h_4ba6e213f37271 1-14
+src/media-engine/common/app_log.hpp
+  h_4ba6e213f37271 1-148
+src/media-engine/common/error.hpp
+  h_4ba6e213f37271 1-18
+src/media-engine/common/request_context.hpp
+  h_4ba6e213f37271 1-41
+src/media-engine/common/time_util.hpp
+  h_4ba6e213f37271 1-122
+src/media-engine/config/config.cpp
+  h_4ba6e213f37271 1-49
+src/media-engine/config/config.hpp
+  h_4ba6e213f37271 1-47
+src/media-engine/download/mp4_timeline.hpp
+  h_4ba6e213f37271 1-37
+src/media-engine/download/recording_download.cpp
+  h_4ba6e213f37271 1-594
+src/media-engine/download/recording_download.hpp
+  h_4ba6e213f37271 1-99
+src/media-engine/media/ff_util.hpp
+  h_4ba6e213f37271 1-18
+src/media-engine/media/jpeg_encoder.cpp
+  h_4ba6e213f37271 1-178
+src/media-engine/media/jpeg_encoder.hpp
+  h_4ba6e213f37271 1-38
+src/media-engine/model/capture_types.hpp
+  h_4ba6e213f37271 1-44
+src/media-engine/model/download_types.hpp
+  h_4ba6e213f37271 1-41
+src/media-engine/sdk/channel_query.hpp
+  h_4ba6e213f37271 1-99
+src/media-engine/sdk/es_log.hpp
+  h_4ba6e213f37271 1-27
+src/media-engine/sdk/es_queue.hpp
+  h_4ba6e213f37271 1-96
+src/media-engine/sdk/sdk_codec.hpp
+  h_4ba6e213f37271 1-33
+src/media-engine/sdk/sdk_env.hpp
+  h_4ba6e213f37271 1-92
+src/sdk/NvrClient.cc
+  h_4ba6e213f37271 69-70,74-76
+src/sdk/NvrClient.h
+  h_4ba6e213f37271 33,36-37
+src/snapshot/SnapshotService.cc
+  h_4ba6e213f37271 79,82,258
+src/snapshot/SnapshotService.h
+  h_4ba6e213f37271 25,44-46
+src/task/DownloadTask.h
+  h_4ba6e213f37271 39-41,57-61
+src/task/TaskManager.cc
+  h_4ba6e213f37271 5-8,113-114,117-125,171-173,181-183,329-369
+src/task/TaskManager.h
+  h_4ba6e213f37271 48-50
+src/web/WebAuth.cc
+  h_4ba6e213f37271 5-12
+src/web/WebAuth.h
+  h_4ba6e213f37271 4-5
+tests/integration_smoke.py
+  h_4ba6e213f37271 1-30
+tests/mp4_file_test.cpp
+  h_4ba6e213f37271 1-93
+tests/mp4_timeline_test.cpp
+  h_4ba6e213f37271 1-44
+tests/nearest_osd_test.cpp
+  h_4ba6e213f37271 1-24
+tests/nginx-prefix.conf
+  h_4ba6e213f37271 8,10
+tests/service_safety.cc
+  h_4ba6e213f37271 86
+tests/snapshot.cc
+  h_4ba6e213f37271 27,30,76-78,93,95-98
+tests/snapshot_web.cjs
+  h_4ba6e213f37271 15,32-34,42-45,89-98,100,102,109
+tests/task_response.cc
+  h_4ba6e213f37271 12-13,16-29
+tests/web_auth.py
+  h_4ba6e213f37271 1,8,10,27-28,30,32-41
+web/index.html
+  h_4ba6e213f37271 6,8-50,55,70,72,75-79,81,151,243-245,248-251,257,280-281,294-295,354,435,521-523
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "12a66ad4070900164aaa17c81cfcc08e42ab7f05",
+  "prompts": {},
+  "humans": {
+    "h_4ba6e213f37271": {
+      "author": "henry.qi <heny.qi@jtexpress.com>"
+    }
+  }
+}
