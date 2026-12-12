@@ -1,0 +1,533 @@
+src/task/TaskRegistry.cc
+  s_f6dd0b07e325a6::t_937f2999eb9940 1-295
+src/media-engine/media/ff_util.hpp
+  h_4ba6e213f37271 1-18
+src/controller/HistoryController.cc
+  h_4ba6e213f37271 1-65
+src/media-engine/sdk/es_queue.hpp
+  h_4ba6e213f37271 1-96
+src/snapshot/SnapshotService.h
+  s_f6dd0b07e325a6::t_4859c95168a848 14
+  h_4ba6e213f37271 25,44-46
+  s_f6dd0b07e325a6::t_6bd88501ca4d19 11-13
+  h_4ba6e213f37271 1-10,15-24,26-43,47-102
+CMakeLists.txt
+  s_e9f8b560068e67::t_507a7e8453ada5 147-148,150
+  s_e9f8b560068e67::t_8f09ccfcdcbd3f 160-161,163-164
+  s_f6dd0b07e325a6::t_e9a57a30863a55 129-130
+  s_e9f8b560068e67::t_9e8fd40e02d804 151-154
+  s_e9f8b560068e67::t_152fa9aa3f5cc0 155-156,158-159
+  s_e9f8b560068e67::t_dbf8ee85d9b5d7 133-134,136-137
+  s_f6dd0b07e325a6::t_abb2926ac85f60 74-76
+  h_4ba6e213f37271 12-13,19,52-56,60,62,81,91,119-128,135,140,149,157,162
+  s_221b0f4ef6c7ed::t_32f1c3bd71fccc 1-11,20-47,63,66-68,84-88,92-107
+  s_f6dd0b07e325a6::t_11327802339bb9 64,69-73,77-80,82-83
+  s_4d0713bf736e2b::t_4434744ef835ef 108-112,131,138-139,141-146,165
+  h_4ba6e213f37271 14-18,48-51,57-59,61,65,89-90,113-118,132
+tests/snapshot_devices.cc
+  s_e9f8b560068e67::t_e8b5a1a1df76d3 207
+  s_f6dd0b07e325a6::t_8f367a704eb78c 1
+  s_e9f8b560068e67::t_b4d1fc6045cd91 22,66,92,111,114,122-125,153,211,213,215-239,243-267,270-287
+  s_e9f8b560068e67::t_4bf5d69661d869 169,176
+  s_e9f8b560068e67::t_dbf8ee85d9b5d7 170-173,175
+  s_e9f8b560068e67::t_8f09ccfcdcbd3f 2-14,16-17,19-21,23,25-49,56-60,62-65,67-73,75-91,93-110,112-113,115-121,126-134,155-168,174,177-190,212,288-292
+  s_e9f8b560068e67::t_6f544097f35dce 15,24,50-55,135-152,154,191-206,208-210
+  s_e9f8b560068e67::t_3c0f67beb6d516 214
+  s_e9f8b560068e67::t_1cd2248057e1e1 18,61,74,240-242,268-269
+tests/mp4_file_test.cpp
+  h_4ba6e213f37271 1-93
+web/dashboard/index.html
+  h_4ba6e213f37271 5,21,77-78,128,147-159
+  s_74e35732c84866::t_8e9d40c738d69b 1-4,6-20,22-76,79-127,129-146,160-161
+src/media-engine/sdk/channel_query.hpp
+  h_4ba6e213f37271 1-99
+src/media-engine/common/request_context.hpp
+  h_4ba6e213f37271 1-41
+src/task/TaskWaitList.h
+  s_f6dd0b07e325a6::t_4e61d517e5cbd4 1-45
+src/media-engine/MediaBridge.cpp
+  h_4ba6e213f37271 1-82,84-94
+  h_4ba6e213f37271 83
+tests/task_response.cc
+  h_4ba6e213f37271 12-13,16-29
+  s_f6dd0b07e325a6::t_b9d441259948a9 2,11,31
+  s_4d0713bf736e2b::t_b160b4b6fe66fc 1,3-10,14-15,30,32-33
+.dockerignore
+  s_b895c3e41c37ad::t_50ef2a58e5bb5f 1-17
+src/common/TimeUtils.cc
+  s_f6dd0b07e325a6::t_8e4d01d19b3d75 1
+  s_f6dd0b07e325a6::t_f790ddeaf887aa 2-4
+  h_4ba6e213f37271 5-123
+data/log/sdk/SdkLog_1_W.log
+  s_85926cae42fbb5::t_482655373ed0e9 1-3
+src/controller/HealthController.cc
+  s_f6dd0b07e325a6::t_c5286447c892b8 1-30
+src/common/AppConfig.h
+  h_4ba6e213f37271 32,46
+  h_4ba6e213f37271 1-31,33-45,47-52
+src/controller/SnapshotController.h
+  h_4ba6e213f37271 18
+  s_f6dd0b07e325a6::t_1a07b274e70323 1-17,19-31
+docs/snapshot-scale-design.md
+  s_e9f8b560068e67::t_9d189577a031d8 4
+  s_e9f8b560068e67::t_7e680fcf4ddd2f 2,6-12
+  s_e9f8b560068e67::t_b4d089d90397f2 1
+  s_e9f8b560068e67::t_88c2c658e5ef76 3
+  s_e9f8b560068e67::t_62128f1d665792 5
+  s_e9f8b560068e67::t_f2da90a73ee36a 13-15
+  h_4ba6e213f37271 16-17
+web/dashboard/dashboard.css
+  h_4ba6e213f37271 34-62
+  h_4ba6e213f37271 1-33
+.gitignore
+  s_41940c85987571::t_01837213f31da4 6
+  h_ca6cbfb8c3448e 1-5
+third_party/lib/HCNetSDK.h
+  h_ca6cbfb8c3448e 1-52934
+.gitattributes
+  s_b895c3e41c37ad::t_b8ff0358e183f0 1-4
+src/controller/HistoryController.h
+  h_4ba6e213f37271 1-15
+src/main.cc
+  h_4ba6e213f37271 8,53,91,98-104,107,146
+  s_e9f8b560068e67::t_16b4ad411db1a6 94-97
+  s_e9f8b560068e67::t_0b53fc33e959a6 83-85,93
+  s_f6dd0b07e325a6::t_cad7c31a43c791 144-145
+  s_e9f8b560068e67::t_4ad2bdf59b2415 64-65,106,109-112,120-123
+  s_f6dd0b07e325a6::t_4c2851c13eb384 7,9
+  h_ca6cbfb8c3448e 1-3,5-6,13-52,54-59,67-69,71-81,124-138,141-143,147-150
+  s_f6dd0b07e325a6::t_23ca745adbb5d3 4
+  s_e9f8b560068e67::t_20277d1f185be4 70
+  s_e9f8b560068e67::t_789e64dd4f96db 82,86-90
+  s_f6dd0b07e325a6::t_99cc4076b214dc 92,105,108,119
+  s_f6dd0b07e325a6::t_f560302a0f9ab5 10-12
+  h_4ba6e213f37271 60-63,66,113-118,139-140
+src/media-engine/media/jpeg_encoder.cpp
+  h_4ba6e213f37271 1-178
+src/media-engine/config/config.hpp
+  h_4ba6e213f37271 1-46
+tests/mp4_timeline_test.cpp
+  h_4ba6e213f37271 1-44
+third_party/include/HCNetSDK_Log_Switch.xml
+  h_ca6cbfb8c3448e 1-12
+tests/service_safety.cc
+  h_4ba6e213f37271 87
+  s_e9f8b560068e67::t_e8b5a1a1df76d3 81,84-85
+  s_e9f8b560068e67::t_dbf8ee85d9b5d7 6-11,14-43,46-80,82-83,86,88-101,120-127
+  s_f6dd0b07e325a6::t_e5727a8088648a 44-45
+  s_f6dd0b07e325a6::t_91f888bf1421bb 1-5,12
+  s_736340d2d38504::t_0a407bae00e307 117,119
+  s_736340d2d38504::t_fa0d16289ba008 102-116,118
+  s_f6dd0b07e325a6::t_50e5854c089027 13
+src/media-engine/common/time_util.hpp
+  h_4ba6e213f37271 1-122
+.env.example
+  s_e9f8b560068e67::t_4ad2bdf59b2415 11-12
+  h_4ba6e213f37271 10
+  s_e9f8b560068e67::t_775183bfd6bbf6 1
+  s_e9f8b560068e67::t_789e64dd4f96db 2,6-7,9
+  s_e9f8b560068e67::t_0b53fc33e959a6 3-4
+  s_e9f8b560068e67::t_3c0f67beb6d516 5,8
+third_party/lib/DecodeCardSdk.h
+  h_ca6cbfb8c3448e 1-451
+src/media-engine/media/jpeg_encoder.hpp
+  h_4ba6e213f37271 1-38
+tests/nginx-prefix.conf
+  s_4d0713bf736e2b::t_ec6297e344acab 5-6
+  h_4ba6e213f37271 8,10
+  s_221b0f4ef6c7ed::t_95d829fe735968 1-4,7,9,11-13
+src/controller/DownloadController.h
+  h_4ba6e213f37271 22,25,27,29,31
+  s_f6dd0b07e325a6::t_4937eb921e4ac2 5-13,15
+  s_f6dd0b07e325a6::t_0f188f76279fca 2-4
+  s_f6dd0b07e325a6::t_356baad5165e60 14
+  h_4ba6e213f37271 1,16-21,23-24,26,28,30,32-51
+web/dashboard/range-picker.js
+  h_4ba6e213f37271 1-174
+src/media-engine/common/error.hpp
+  h_4ba6e213f37271 1-18
+tests/snapshot_pool.cc
+  s_e9f8b560068e67::t_9e8fd40e02d804 2-9,11-61
+  s_e9f8b560068e67::t_b6bc6f660777a9 10
+  s_f6dd0b07e325a6::t_97872ef54d092a 1
+docker-entrypoint.sh
+  h_ca6cbfb8c3448e 1-6,8-32
+  h_4ba6e213f37271 7
+src/media-engine/config/config.cpp
+  h_4ba6e213f37271 1-48
+src/media-engine/model/capture_types.hpp
+  h_4ba6e213f37271 1-44
+tests/snapshot.cc
+  s_e9f8b560068e67::t_789e64dd4f96db 44-45,67-70,74-75,85
+  s_e9f8b560068e67::t_507a7e8453ada5 1,5-7,10-20,24-26,28-29,31-40,47-53,55-66,72-73,79-84,86-87,94,115-116
+  s_f6dd0b07e325a6::t_ca0c010e47ea25 41-43,46
+  s_f6dd0b07e325a6::t_3a1ae19fadd6b3 88,90
+  s_f6dd0b07e325a6::t_98bdbf7392e55c 54
+  s_f6dd0b07e325a6::t_97ccc5dc3a40d7 2-4,8-9
+  s_e9f8b560068e67::t_faeffe3319dcba 71
+  s_e9f8b560068e67::t_f50fc8ca869dfe 89,91-92
+  s_f6dd0b07e325a6::t_c592510d428add 107
+  s_f6dd0b07e325a6::t_d50e9ecffd9df2 113
+  h_4ba6e213f37271 27,30,76-78,93,95-98
+  s_e9f8b560068e67::t_152fa9aa3f5cc0 21-23,100-106,108-112,114
+  s_f6dd0b07e325a6::t_2ff11db72dc22e 99
+tests/task_async.cc
+  s_e9f8b560068e67::t_152fa9aa3f5cc0 1,5-51,55,57-84,86-100,104-174
+  s_736340d2d38504::t_474cdd77dc6f58 52-54,56
+  s_736340d2d38504::t_5304f23e3098b4 101-103
+  s_f6dd0b07e325a6::t_65619543b27f72 2-3
+  s_736340d2d38504::t_3eba0835f660a5 85
+  s_736340d2d38504::t_bddd8fccf0eb54 4
+third_party/动态库加载说明.txt
+  h_ca6cbfb8c3448e 1-46
+docs/snapshot-100nvr-design.md
+  s_e9f8b560068e67::t_9d189577a031d8 2,4,6,13,15,17,19,21,23,25-27,29,31-33,35,37,39,41,43
+  s_e9f8b560068e67::t_cea42f9bf80723 3,5,7-12,14,16,18,20,22,24,28,30,34,36,38,40,42,44
+  s_e9f8b560068e67::t_ce8ce5669b8ec6 1
+src/task/TaskWaitList.cc
+  s_f6dd0b07e325a6::t_51076885b8a932 1-88
+src/media-engine/capture/nearest_osd.hpp
+  h_4ba6e213f37271 1-33
+src/media-engine/capture/history_capture.hpp
+  h_4ba6e213f37271 1-4,6,8-12,14-32,37-40,42-48,50-61,63-71,74-94
+  h_4ba6e213f37271 5,7,13,33-36,41,49,62,72-73
+src/task/TaskManager.h
+  s_736340d2d38504::t_2e419d1dae1b96 30-32
+  s_f6dd0b07e325a6::t_b8416474dcd35c 5-29,34-51,55-88
+  s_f6dd0b07e325a6::t_9d46aa0c9bdf10 3-4
+  h_4ba6e213f37271 52-54
+  s_f6dd0b07e325a6::t_8d7b959948f40a 1-2
+  s_f6dd0b07e325a6::t_abb9590cb7c4c9 89-91
+  h_4ba6e213f37271 33
+src/media-engine/model/download_types.hpp
+  h_4ba6e213f37271 1-22,26-34,36-45
+  h_4ba6e213f37271 23-25,35
+src/web/WebAuth.cc
+  s_f6dd0b07e325a6::t_7fa102ec9398c7 1
+  h_4ba6e213f37271 6,12,19-20,22
+  h_4ba6e213f37271 2-5,7-11,13-18,21,23-27
+third_party/lib/DataType.h
+  h_ca6cbfb8c3448e 1-111
+src/snapshot/SnapshotService.cc
+  h_4ba6e213f37271 79,82,258
+  s_f6dd0b07e325a6::t_8d3fe0b1904690 1-2
+  h_4ba6e213f37271 3-78,80-81,83-257,259-345
+src/media-engine/sdk/es_log.hpp
+  h_4ba6e213f37271 1-27
+src/media-engine/download/recording_download.cpp
+  h_4ba6e213f37271 1-39,44,46-146,158-480,483-488,492-512,516-532,534,536-559,563-581,584-588,595-603,605-627
+  h_4ba6e213f37271 40-43,45,147-157,481-482,489-491,513-515,533,535,560-562,582-583,589-594,604
+src/sdk/NvrClient.cc
+  h_4ba6e213f37271 69-70,74-76
+  s_f6dd0b07e325a6::t_57c1453f1380cc 1-3
+  h_4ba6e213f37271 4-68,71-73,77-245
+tests/web_auth.py
+  h_4ba6e213f37271 1,8,10,27-28,30,38-42
+  s_4d0713bf736e2b::t_f518ac739df1f2 24-25
+  s_221b0f4ef6c7ed::t_877d6e424857b5 2-7,9,11-23,26,29,31-37,43-44
+src/controller/HealthController.h
+  h_4ba6e213f37271 13
+  s_f6dd0b07e325a6::t_7acfb55f5bcdad 1-12,14-20
+src/media-engine/download/mp4_timeline.hpp
+  h_4ba6e213f37271 1-37
+src/media-engine/capture/realtime_capture.hpp
+  h_4ba6e213f37271 1-14
+src/MediaBridge.h
+  h_4ba6e213f37271 1-31,33-37
+  h_4ba6e213f37271 32
+tests/integration_smoke.py
+  h_4ba6e213f37271 1-2,4-9,11,19-21,23-26,28-29
+  h_4ba6e213f37271 3,10,12-18,22,27
+Dockerfile
+  s_1bdbe4445b8e2b::t_60afdb74ef75c6 1-3,18,22,35-58,62-63,71-75
+  h_ca6cbfb8c3448e 4-17,19-21,23-34,59-61,64-69,77-79,81-94
+  s_1bdbe4445b8e2b::t_b1dff2156adf73 76
+  h_4ba6e213f37271 70,80
+src/media-engine/capture/history_capture.cpp
+  h_4ba6e213f37271 1,3-53,55-65,67-70,74-115,117-138,140-146,160-179,182,185-196,198-208,213-228,230,232,234,236-257,259,261-278,290-301,303,315-316,318,320-335,337-352,372,382,384,389-395,399-420,422-459,461-463,465-471,473,475-486,489-490,496-504,506-507,509-511
+  h_4ba6e213f37271 2,54,66,71-73,116,139,147-159,180-181,183-184,197,209-212,229,231,233,235,258,260,279-289,302,304-314,317,319,336,353-371,373-381,383,385-388,396-398,421,460,464,472,474,487-488,491-495,505,508
+config/config.json
+  s_e9f8b560068e67::t_789e64dd4f96db 21-23,25
+  s_e9f8b560068e67::t_4ad2bdf59b2415 16,27-30
+  s_e9f8b560068e67::t_3c0f67beb6d516 20,24
+  s_e9f8b560068e67::t_85349aff5ddb03 17,26
+  s_e9f8b560068e67::t_20277d1f185be4 14
+  s_e9f8b560068e67::t_0b53fc33e959a6 18-19
+  h_ca6cbfb8c3448e 1-13,15,31-42
+src/controller/RequestParsers.h
+  s_f6dd0b07e325a6::t_2354a6de15de03 1-10,13-75,77-78,81-95,103,105,108-113,116-154,156-158,161-174,181-185,187-191
+  s_f6dd0b07e325a6::t_91056d61302afb 11-12
+  h_4ba6e213f37271 76,79-80,96-102,104,106-107,114-115,155,159-160,175-180,186
+src/media-engine/capture/realtime_capture.cpp
+  h_4ba6e213f37271 1-72
+CLAUDE.md
+  h_ca6cbfb8c3448e 1-41,58-59,64-73
+  s_f6dd0b07e325a6::t_cca6a03075efde 51-55
+  s_f6dd0b07e325a6::t_5e0fd0c1d95a11 42-50,56-57,60-63
+README.md
+  s_4d0713bf736e2b::t_bbd0bd411cb615 77-84,86-88,90-96,102,414-418
+  s_e9f8b560068e67::t_dab72295dd5611 158
+  s_f6dd0b07e325a6::t_e695be36ec53f5 367-377,381-383,386,391
+  s_e9f8b560068e67::t_62bb125ce8bba7 164,166,339,343,347
+  s_f6dd0b07e325a6::t_545a00b022ab17 378-380
+  s_1bdbe4445b8e2b::t_0a5e0be43d05eb 361
+  s_e9f8b560068e67::t_4ad2bdf59b2415 170,172,348-349
+  s_e9f8b560068e67::t_507a7e8453ada5 71,125,127,139-142,144-150,154,156,167,426
+  h_ca6cbfb8c3448e 1-8,12-29,31-39,52-55,57-58,60,73,100,103-105,117,175-191,193-221,224-225,227-230,233-236,238-244,246-259,261,269-271,273-280,282-302,304-309,312,315,318-319,322-335,337-338,350-353,356-360,362-366,384-385,392-413
+  h_4ba6e213f37271 9-11,30,85,89,138,143,153,165,171,192,226,237,245,260,265,272,281,303,346,355,387-390,419
+  s_e9f8b560068e67::t_ec2f4e496c3bc7 152
+  s_e9f8b560068e67::t_775183bfd6bbf6 263-264,266,336,354
+  s_e9f8b560068e67::t_faeffe3319dcba 174
+  s_e9f8b560068e67::t_248ca210537a4f 168
+  s_e9f8b560068e67::t_f50fc8ca869dfe 155,159-163,340-342,344-345
+  s_736340d2d38504::t_0a3c798a589a14 231-232
+  s_e9f8b560068e67::t_524dbc56fb5610 126
+  s_e9f8b560068e67::t_132cfb7450f2c8 151
+  s_e9f8b560068e67::t_705cc833338c08 157
+  s_e9f8b560068e67::t_65559829f31b06 169
+  s_e9f8b560068e67::t_66341a010352a5 173
+  s_e9f8b560068e67::t_178ebdaf517dea 427
+  s_74e35732c84866::t_7ba50934837c2c 40-51,56,59,61-70,72,74-76,97-99,101,106-116,118-124,128-137,222-223,262,267-268,310-311,313-314,316-317,320-321,420-425
+third_party/lib/plaympeg4.h
+  h_ca6cbfb8c3448e 1-760
+src/web/WebAuth.h
+  h_4ba6e213f37271 5
+  h_4ba6e213f37271 1-4
+src/controller/SnapshotController.cc
+  h_4ba6e213f37271 57-67,73,76,102-103,111
+  s_f6dd0b07e325a6::t_e61dc641b9e9ac 1-4,6-56,68-72,74-75,77-101,104-110,112-121
+  s_f6dd0b07e325a6::t_4e5c8f4c5db816 5
+src/media-engine/common/app_log.hpp
+  h_4ba6e213f37271 1-148
+src/controller/RecordSearchController.cc
+  s_f6dd0b07e325a6::t_f5bf8dd6c95b5b 1-77
+src/media-engine/sdk/sdk_env.hpp
+  h_4ba6e213f37271 1-47,51-77,80-93,96-98
+  h_4ba6e213f37271 48-50,78-79,94-95
+src/common/AppConfig.cc
+  s_f6dd0b07e325a6::t_a0c30b08996a07 1
+  h_4ba6e213f37271 130-131
+  h_4ba6e213f37271 2-129,132-154
+src/controller/DownloadController.cc
+  s_736340d2d38504::t_e96bd566052c33 76
+  s_f6dd0b07e325a6::t_58bf183a216c0d 3
+  s_f6dd0b07e325a6::t_928f161d1d33a1 6
+  s_f6dd0b07e325a6::t_08bf285ae204bd 1
+  s_f6dd0b07e325a6::t_48c6a0418a0b62 4-5,11-13,21,23,29,60-67,69-72,77,86-96,98-103,134,142-143,145,155-156,180,182,190-191,195-196,201,204,211-212,221,232,237,243-244,255-256
+  s_f6dd0b07e325a6::t_5f2c15126aef1f 10
+  h_4ba6e213f37271 14-15,46-59,68,97,106,121,132,167,177,194
+  s_f6dd0b07e325a6::t_a5177c616e5156 2
+  s_f6dd0b07e325a6::t_ee6b68f82a93c6 7-9
+  s_f6dd0b07e325a6::t_d1e4d58fa40e90 22
+  s_f6dd0b07e325a6::t_fbd603dc6801c4 24-28
+  s_f6dd0b07e325a6::t_d31426515533db 78-80,83-85
+  s_f6dd0b07e325a6::t_98f8acac56dd07 135-137,139-141
+  s_f6dd0b07e325a6::t_545f75d75a360d 144
+  s_f6dd0b07e325a6::t_31abfb2b30cfb7 146-148,152-154
+  s_f6dd0b07e325a6::t_7dc50f2abae52c 181
+  s_f6dd0b07e325a6::t_61718738754c89 183-185,187-189
+  s_f6dd0b07e325a6::t_f0e485f447113d 197-200
+  s_f6dd0b07e325a6::t_b96cc7d98eba90 202-203
+  s_f6dd0b07e325a6::t_114274ca6e439e 205-210
+  s_f6dd0b07e325a6::t_2705e6422f7fcf 213-215,218-220
+  s_f6dd0b07e325a6::t_675d4cdd178a2d 222-224,229-231
+  s_f6dd0b07e325a6::t_f3bcded7339363 233-236
+  s_f6dd0b07e325a6::t_cc2a75474afc05 238-242
+  s_f6dd0b07e325a6::t_848058bff8b307 245-247,252-254
+  h_4ba6e213f37271 16-20,30-45,73-75,81-82,104-105,107-120,122-131,133,138,149-151,157-166,168-176,178-179,186,192-193,216-217,225-228,248-251
+tests/nearest_osd_test.cpp
+  h_4ba6e213f37271 1-24
+src/task/TaskManager.cc
+  s_f6dd0b07e325a6::t_9049b5c7bdee6a 4,9-14,16-98,101-102,112-156,160-166,170-189,198,202-204,230-364,368,418-544,550
+  h_4ba6e213f37271 5-8,99-100,103-111,157-159,167-169,371-411
+  s_736340d2d38504::t_9a2b299cf2661a 15
+  s_736340d2d38504::t_d26b650b6633c1 206-229
+  s_f6dd0b07e325a6::t_d27249a79ac09e 1
+  s_f6dd0b07e325a6::t_a30061b47d4423 3
+  s_f6dd0b07e325a6::t_0b103af63d2cf1 2
+  s_f6dd0b07e325a6::t_40c7d719a49400 190-192,195-197
+  s_f6dd0b07e325a6::t_9aa16833c68b4d 199-201
+  s_f6dd0b07e325a6::t_624361cb69316b 365-367
+  s_f6dd0b07e325a6::t_b02679ca748880 545-549
+  h_4ba6e213f37271 193-194,205,369-370,412-417
+src/task/DownloadTask.h
+  h_4ba6e213f37271 41-43,60-64
+  h_4ba6e213f37271 1-40,44-59,65-69
+src/sdk/NvrClient.h
+  h_4ba6e213f37271 33,36-37
+  h_4ba6e213f37271 1-32,34-35,38-68
+src/task/TaskRegistry.h
+  s_f6dd0b07e325a6::t_d0002c67fa1f58 1-57
+src/media-engine/sdk/sdk_codec.hpp
+  h_4ba6e213f37271 1-33
+src/controller/RecordSearchController.h
+  h_4ba6e213f37271 16
+  s_f6dd0b07e325a6::t_a0ede98bb6a0c7 1-15,17-27
+docker-compose.yml
+  s_41940c85987571::t_b830d6ea03c564 12
+  s_221b0f4ef6c7ed::t_ae305b2c3bfa5b 1-8,10-11,13,26-40,42-50
+  s_e9f8b560068e67::t_789e64dd4f96db 14,18-19,23
+  s_e9f8b560068e67::t_0b53fc33e959a6 15-16
+  s_e9f8b560068e67::t_20277d1f185be4 20
+  h_4ba6e213f37271 22,41
+  s_e9f8b560068e67::t_4ad2bdf59b2415 24-25
+  s_41940c85987571::t_1045b063e76220 9
+  s_e9f8b560068e67::t_3c0f67beb6d516 17,21
+src/media-engine/download/recording_download.hpp
+  h_4ba6e213f37271 1-53,55-100
+  h_4ba6e213f37271 54
+src/sdk/HikSdk.cc
+  s_f6dd0b07e325a6::t_78ea110835f1f9 1
+  s_f6dd0b07e325a6::t_59ef9244eb2cb1 2-4
+  h_4ba6e213f37271 5-145
+src/Management.h
+  h_4ba6e213f37271 1-7
+src/common/ApiResponse.h
+  h_4ba6e213f37271 1-30
+src/common/BoundedThreadPool.h
+  h_4ba6e213f37271 1-77
+src/common/JobStore.cc
+  h_4ba6e213f37271 1-126
+src/common/JobStore.h
+  h_4ba6e213f37271 1-36
+src/common/PublicPath.h
+  h_4ba6e213f37271 1-14
+src/common/TimeUtils.h
+  h_4ba6e213f37271 1-31
+src/media-engine/capture/frame_match.hpp
+  h_4ba6e213f37271 1-13
+src/media-engine/plan/http_routes.hpp
+  h_4ba6e213f37271 1-63
+src/media-engine/plan/manager.cpp
+  h_4ba6e213f37271 1-903
+src/media-engine/plan/manager.hpp
+  h_4ba6e213f37271 1-28
+src/media-engine/plan/operations.hpp
+  h_4ba6e213f37271 1-256
+src/media-engine/plan/service.cpp
+  h_4ba6e213f37271 1-208
+src/media-engine/plan/storage.hpp
+  h_4ba6e213f37271 1-105
+src/media-engine/plan/timing.hpp
+  h_4ba6e213f37271 1-67
+src/sdk/HikSdk.h
+  h_4ba6e213f37271 1-36
+src/task/ArtifactCatalog.cc
+  h_4ba6e213f37271 1-280
+src/task/ArtifactCatalog.h
+  h_4ba6e213f37271 1-66
+src/task/OrphanCleanup.h
+  h_4ba6e213f37271 1-36
+tests/job_store.cc
+  h_4ba6e213f37271 1-67
+tests/plan_timing_test.cpp
+  h_4ba6e213f37271 1-27
+tests/recording_web.cjs
+  h_4ba6e213f37271 1-60
+tests/recordings_http.py
+  h_4ba6e213f37271 1-555
+tests/recordings_sdk_stub.cc
+  h_4ba6e213f37271 1-145
+web/dashboard/dashboard.js
+  h_4ba6e213f37271 1-538
+web/dashboard/downloads.js
+  h_4ba6e213f37271 1-272
+web/dashboard/time-picker.js
+  h_4ba6e213f37271 1-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "3838035997cdb97ba0b0105b72ca4c1b4d720828",
+  "prompts": {},
+  "humans": {
+    "h_4ba6e213f37271": {
+      "author": "henry.qi <heny.qi@jtexpress.com>"
+    },
+    "h_ca6cbfb8c3448e": {
+      "author": "henry.qi <henry.qi@jtexpress.com>"
+    }
+  },
+  "sessions": {
+    "s_1bdbe4445b8e2b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3dbffaef-82b3-4475-8e85-e34ab483a423",
+        "model": "unknown"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_221b0f4ef6c7ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0ec7b-cb03-79d3-8fc6-956c0ca176fa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_41940c85987571": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "09944a25-17f4-4f1b-b0e9-0638822a5ec1",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "henry.qi <heny.qi@jtexpress.com>"
+    },
+    "s_4d0713bf736e2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c34e-c9b5-7232-9c91-4509ef4a568b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_736340d2d38504": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1ec67532-e6c2-4488-91e7-e5c294a03c38",
+        "model": "glm-5.3"
+      },
+      "human_author": "henry.qi <heny.qi@jtexpress.com>"
+    },
+    "s_74e35732c84866": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ae1f60c-2594-42ad-9300-5267c2878205",
+        "model": "unknown"
+      },
+      "human_author": "henry.qi <heny.qi@jtexpress.com>"
+    },
+    "s_85926cae42fbb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0ec64-2ad3-7e11-9b61-3e322a51d39c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_b895c3e41c37ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7d4a391d-cb22-478c-ab0d-e13d3cc43233",
+        "model": "glm-5.3"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_e9f8b560068e67": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f5a5-c291-7c20-8d74-dc60accfa751",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    },
+    "s_f6dd0b07e325a6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1e0ee110-3176-4478-81d3-5f87a36635d8",
+        "model": "glm-5.3"
+      },
+      "human_author": "henry.qi <henry.qi@jtexpress.com>"
+    }
+  }
+}
