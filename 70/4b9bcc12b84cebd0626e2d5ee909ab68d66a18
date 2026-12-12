@@ -1,0 +1,22 @@
+docker-compose.yml
+  s_41940c85987571::t_b830d6ea03c564 12
+  s_41940c85987571::t_1045b063e76220 9
+.gitignore
+  s_41940c85987571::t_01837213f31da4 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "704b9bcc12b84cebd0626e2d5ee909ab68d66a18",
+  "prompts": {},
+  "sessions": {
+    "s_41940c85987571": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "09944a25-17f4-4f1b-b0e9-0638822a5ec1",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "henry.qi <heny.qi@jtexpress.com>"
+    }
+  }
+}
