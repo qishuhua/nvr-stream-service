@@ -1,0 +1,50 @@
+services:
+  nvr-stream-service:
+    build:
+      context: .
+    image: nvr-stream-service:latest
+    container_name: nvr-stream-service
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:8300:8300"   # 允许外部机器访问；容器内监理由 NVR_LISTEN_HOST 控制
+    environment:
+      TZ: Asia/Shanghai
+      NVR_LISTEN_HOST: "0.0.0.0" # 容器内监听地址
+      NVR_TRACE_FILE_ERRORS: "${NVR_TRACE_FILE_ERRORS:-0}"  # 排障时可临时置 1: 输出 SDK 打开失败的文件路径
+      NVR_SNAPSHOT_MAX_QUEUED: "${NVR_SNAPSHOT_MAX_QUEUED:-1024}"
+      NVR_SNAPSHOT_WORKERS: "${NVR_SNAPSHOT_WORKERS:-32}"
+      NVR_SNAPSHOT_MAX_CACHED_DEVICES: "${NVR_SNAPSHOT_MAX_CACHED_DEVICES:-128}"
+      NVR_SNAPSHOT_REQUEST_TIMEOUT_SECONDS: "${NVR_SNAPSHOT_REQUEST_TIMEOUT_SECONDS:-240}"
+      NVR_SNAPSHOT_PER_DEVICE_QUEUED: "${NVR_SNAPSHOT_PER_DEVICE_QUEUED:-64}"
+      NVR_SNAPSHOT_IDLE_SECONDS: "${NVR_SNAPSHOT_IDLE_SECONDS:-300}"
+      NVR_RECV_TIMEOUT_MS: "${NVR_RECV_TIMEOUT_MS:-10000}"
+      NVR_SNAPSHOT_QUEUE_TIMEOUT_SECONDS: "${NVR_SNAPSHOT_QUEUE_TIMEOUT_SECONDS:-180}"
+      NVR_SNAPSHOT_MAX_IMAGE_MIB: "${NVR_SNAPSHOT_MAX_IMAGE_MIB:-16}"
+      NVR_SNAPSHOT_IMAGE_MEMORY_MIB: "${NVR_SNAPSHOT_IMAGE_MEMORY_MIB:-512}"
+      NVR_RECORD_SEARCH_MAX_CONCURRENCY: "${NVR_RECORD_SEARCH_MAX_CONCURRENCY:-4}"
+      NVR_RECORD_SEARCH_MAX_QUEUED: "${NVR_RECORD_SEARCH_MAX_QUEUED:-64}"
+      # 常用覆盖项(此处默认同 config.json, 按需修改):
+      # NVR_MAX_CONCURRENCY: "2"        # 最大并发下载数
+      # NVR_TASK_TTL_SECONDS: "86400"   # 完成任务及文件保留时长
+      # NVR_MAX_RANGE_HOURS: "24"       # 单次下载时间跨度上限
+      # NVR_LOG_LEVEL: "INFO"
+    volumes:
+      # 使用 Docker 管理的持久卷，避免宿主机目录权限/标签影响容器写入。
+      # 入口脚本初始化卷权限后，以 nvr 用户启动服务。
+      - nvr-download-data:/data/download
+      - nvr-plan-data:/data/plans
+      - nvr-log-data:/data/log
+      # 需要修改监听端口/线程等配置时挂载自定义配置:
+      # - ./config:/opt/nvr-service/config:ro
+    healthcheck:
+      # /dev/tcp 是 bash 特性, 必须显式用 bash 执行(默认 sh/dash 不支持)
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8300 && printf 'GET /nvr/health HTTP/1.0\\r\\n\\r\\n' >&3 && grep -q '200' <&3"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  nvr-download-data:
+  nvr-plan-data:
+  nvr-log-data:

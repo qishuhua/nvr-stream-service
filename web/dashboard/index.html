@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海康 NVR 媒体管理</title><link rel="stylesheet" href="./assets/dashboard.css"><script src="./assets/time-picker.js" defer></script><script src="./assets/range-picker.js" defer></script><script src="./assets/downloads.js" defer></script><script src="./assets/dashboard.js" defer></script>
+</head>
+<body><div class="shell">
+<header><div class="brand"><div class="mark" aria-hidden="true">◉</div><div><h1>海康 NVR 媒体管理</h1><p>设备、截图计划与录像下载</p></div></div><span id="connection" class="badge">连接中</span></header>
+<nav aria-label="主导航">
+<button data-tab="overview" aria-current="page">概览</button><button data-tab="devices">设备</button><button data-tab="recordings">录像与截图</button><button data-tab="plans">截图计划</button><button data-tab="video-plans">视频保存计划</button><button data-tab="downloads">下载任务与文件</button><button data-tab="storage">OSS / S3</button><button data-tab="records">执行记录</button>
+</nav>
+<main>
+<section data-panel="overview">
+<div class="head"><div><h2>运行概览</h2><p>设备、计划和记录保存在服务端。</p></div><button data-action="reload">刷新数据</button></div>
+<div class="stats"><article>已配置设备<strong id="count-devices">0</strong></article><article>启用中的计划<strong id="count-plans">0</strong></article><article>最近成功任务<strong id="count-success">0</strong></article></div>
+<article><h2>开始使用</h2><p>先添加设备，再在截图计划选择 NVR 和通道，或在「录像与截图」对指定通道查询录像或抓取单张图片。</p><div class="actions"><button data-action="device-new" class="primary">添加设备</button><button data-action="plan-new">创建计划</button><button type="button" data-action="show-downloads">下载任务与文件</button></div></article>
+</section>
+<section data-panel="devices" hidden><article><div class="head"><h2>设备列表</h2><button class="primary" data-action="device-new">新增设备</button></div>
+<p>只接入海康 HCNetSDK 设备，SDK 端口默认 8000。</p>
+<div class="table"><table><thead><tr><th>名称</th><th>地址</th><th>操作</th></tr></thead><tbody id="devices"></tbody></table></div></article></section>
+<section data-panel="recordings" hidden><article><div class="head"><h2>录像与截图</h2></div>
+<label>NVR<select id="recording-device"><option value="">请选择 NVR</option></select></label>
+<p id="recording-channels-status" class="muted" role="status">请选择 NVR，再从指定通道进入。</p>
+<div class="table media-channels"><table><thead><tr><th>通道</th><th>名称</th><th>状态</th><th>操作</th></tr></thead><tbody id="recording-channels"></tbody></table></div></article></section>
+<section data-panel="plans" hidden><article><div class="head"><h2>截图计划</h2><button class="primary" data-action="plan-new">新建计划</button></div>
+<p>实时计划按北京时间运行；回放任务按录像机本地时间匹配录像帧。</p>
+<div class="table"><table><thead><tr><th>计划 / 设备</th><th>规则</th><th>状态</th><th>操作</th></tr></thead><tbody id="plans"></tbody></table></div></article></section>
+<section data-panel="video-plans" hidden><article><div class="head"><h2>视频保存计划</h2><button class="primary" data-action="video-new">新建视频计划</button></div>
+<p>每个计划选择一个海康通道。实时按固定间隔取接下来的一段；录像回放按给定范围提取完整片段。保存时长不得超过间隔。</p>
+<div class="table"><table><thead><tr><th>计划 / 通道</th><th>规则</th><th>状态</th><th>操作</th></tr></thead><tbody id="video-plans"></tbody></table></div></article></section>
+<section data-panel="downloads" class="downloads-panel" aria-label="下载任务与文件" hidden>
+  <div id="download-banner" class="download-banner" role="status" hidden></div>
+  <article>
+    <h2>服务器录像文件清理</h2>
+    <p>本地录像副本完成后保留 7 天，到期自动删除；不影响 NVR 上的录像。</p>
+    <div class="task-ops file-pagination"><button id="artifactPrev" type="button" disabled>上一页</button><button id="artifactNext" type="button" disabled>下一页</button><button id="artifactRefresh" type="button">刷新文件</button></div>
+    <div id="artifactList" aria-live="polite"><div class="empty">正在读取录像文件…</div></div>
+  </article>
+
+  <article>
+    <div class="head"><h2>下载任务</h2><button id="taskRefresh" type="button">刷新任务</button></div>
+    <div id="taskList"><div class="empty">暂无任务</div></div>
+  </article>
+  <p class="muted">「移出列表」不会删除文件；清理磁盘请使用「删除服务器文件」。</p>
+</section>
+<section data-panel="storage" hidden><article><h2>阿里云 OSS · S3 兼容上传</h2><p>使用 S3 Endpoint 和已创建的私有 Bucket。建议用仅有目标路径 PutObject 权限的凭证。</p>
+<form id="storage-form" class="grid">
+<label>HTTPS Endpoint<input name="endpoint" placeholder="https://s3.oss-cn-shanghai.aliyuncs.com"></label><label>Region<input name="region" placeholder="cn-shanghai"></label>
+<label>Bucket<input name="bucket"></label><label>对象前缀<input name="prefix" placeholder="snapshots"></label>
+<label>AccessKey ID<input name="access_key_id" autocomplete="off"></label><label>AccessKey Secret（留空保留）<input name="secret_access_key" type="password" autocomplete="new-password"></label>
+<label>STS Token（留空保留）<input name="session_token" type="password" autocomplete="new-password"></label>
+<div><label class="check"><input type="checkbox" name="force_path_style"> 使用路径样式（兼容 S3 服务）</label><label class="check"><input type="checkbox" name="clear_secret"> 清除已保存的 Secret</label><label class="check"><input type="checkbox" name="clear_token"> 清除已保存的 Token</label></div>
+<div class="wide"><button class="primary">保存 OSS 配置</button> <span id="storage-status" class="muted"></span></div>
+</form></article></section>
+<section data-panel="records" hidden><article><h2>计划执行</h2>
+<div class="table"><table><thead><tr><th>计划</th><th>时间</th><th>状态</th><th>结果</th></tr></thead><tbody id="runs"></tbody></table></div></article>
+<article><div class="head"><h2>最近执行记录</h2><button data-action="reload">刷新</button></div>
+<p>最多保留 200 条记录与对应 JPEG / MP4；MP4 本地保留上限 4 GiB；已上传的对象不随本地记录清理。</p>
+<div class="table"><table><thead><tr><th>计划 / 设备</th><th>执行 / 目标 / 实际 OSD</th><th>结果</th><th>文件 / OSS</th></tr></thead><tbody id="records"></tbody></table></div></article></section>
+</main>
+<footer>NVR 媒体管理 · 实时抓图 / 录像回放取帧</footer>
+</div>
+
+<dialog id="detail-dialog">
+<div class="head"><div><h2 id="detail-title">设备详情</h2><p id="detail-address"></p></div><button data-close="detail-dialog">关闭</button></div>
+<div class="actions"><button type="button" data-action="detail-channels">刷新通道</button><span id="detail-channel-status" class="muted" role="status"></span></div>
+<div class="table"><table><thead><tr><th>通道</th><th>名称</th><th>状态</th></tr></thead><tbody id="detail-channels"></tbody></table></div>
+</dialog>
+
+<dialog id="recording-dialog" aria-labelledby="recording-title">
+<div class="head"><div><h2 id="recording-title">录像查询与下载</h2><p id="recording-channel"></p></div>
+<button data-close="recording-dialog">返回通道列表</button></div>
+<div class="grid">
+<label>开始时间<input id="recording-start" type="datetime-local" step="1" data-time-wheel></label>
+<label>结束时间<input id="recording-end" type="datetime-local" step="1" data-time-wheel data-time-peer="recording-start"></label>
+</div>
+<div class="actions"><button type="button" class="range-open" data-range-start="recording-start" data-range-end="recording-end" data-range-title="录像时间段">日历选段</button>
+<button type="button" data-action="recording-search" class="primary">查询录像</button>
+<button type="button" data-action="recording-download">按时间下载</button><button type="button" data-action="show-downloads">下载任务与文件</button></div>
+<p class="muted">时间按录像机本地时间填写，不用再次输入设备参数。</p>
+<p id="recording-search-status" class="muted" role="status"></p>
+<div class="table"><table><thead><tr><th>开始时间</th><th>结束时间</th><th>大小</th><th>操作</th></tr></thead><tbody id="recording-results"></tbody></table></div>
+<div class="actions"><span id="recording-job-status" class="muted" role="status"></span><a id="recording-file" class="button" download hidden>保存 MP4</a></div>
+</dialog>
+
+<dialog id="snapshot-dialog" aria-labelledby="snapshot-title">
+<div class="head"><div><h2 id="snapshot-title">单次截图</h2><p id="snapshot-channel"></p></div><button data-close="snapshot-dialog">返回通道列表</button></div>
+<div class="actions"><button type="button" data-action="snapshot-live" class="primary">实时截图</button></div>
+<div class="grid">
+<label>回放时间（录像机本地时间）<input id="snapshot-time" type="datetime-local" step="0.001" data-time-wheel></label>
+<div class="actions"><button type="button" data-action="snapshot-history">回放截图</button></div>
+</div>
+<p id="snapshot-status" class="muted" role="status" aria-live="polite"></p>
+<div id="snapshot-result" hidden><img id="snapshot-image" alt="截图预览"><a id="snapshot-save" class="button" download="snapshot.jpg">下载 JPEG</a></div>
+</dialog>
+
+<dialog id="device-dialog"><div class="head"><h2 id="device-title">新增海康设备</h2><button data-close="device-dialog">关闭</button></div>
+<form id="device-form" class="grid">
+<input type="hidden" name="id"><label>设备地址<input name="host" placeholder="192.168.1.64" required></label>
+<p class="wide">通过海康 HCNetSDK 连接设备。</p>
+<label>SDK 端口<input name="port" type="number" min="1" max="65535" value="8000" required></label>
+<label>用户名<input name="username" autocomplete="off" required></label><label>密码（修改时留空保留）<input name="password" type="password" autocomplete="new-password"></label>
+<p class="wide">名称、类型和通道从设备读取，不需要手填。</p>
+<div class="wide actions"><button class="primary">保存设备</button><button type="button" data-action="discover">读取设备</button></div>
+<output id="device-profile" class="wide muted" role="status"></output>
+<details id="device-inspection" class="wide channel-fold" hidden><summary id="device-channel-summary">通道信息</summary><div class="table channel-preview"><table><thead><tr><th>通道</th><th>名称</th><th>状态</th></tr></thead><tbody id="device-channels"></tbody></table></div></details>
+</form></dialog>
+
+<dialog id="plan-dialog"><div class="head"><h2 id="plan-title">新建计划</h2><button data-close="plan-dialog">关闭</button></div>
+<form id="plan-form" class="grid">
+<input type="hidden" name="id"><input type="hidden" name="media_type" value="snapshot"><label>计划名称<input name="name" maxlength="128" required></label>
+<label>任务时段<select name="mode"><option value="live">实时计划</option><option value="history">录像回放计划（单次）</option></select></label>
+<label data-video-only hidden>单段保存时长（1–300 秒）<input name="duration_seconds" type="number" min="1" max="300" value="30"></label>
+<fieldset class="wide"><legend>采集设备和通道</legend><div id="target-editor"></div><button type="button" data-action="target-add">添加设备</button></fieldset>
+<div class="grid wide" id="live-fields">
+<label data-snapshot-only>触发规则<select name="kind"><option value="interval">固定间隔</option><option value="daily">每天指定时刻</option></select></label>
+<label data-rule="interval">间隔（10–86400 秒）<input name="interval_seconds" type="number" min="10" max="86400" value="300"></label>
+<label data-rule="interval">每日开始（可选）<input name="daily_start" type="time" step="1" data-time-wheel></label><label data-rule="interval">每日结束（可跨午夜）<input name="daily_end" type="time" step="1" data-time-wheel></label>
+<label data-rule="daily" class="wide" hidden>每天执行时刻（每行一个 HH:MM[:SS]）<textarea name="times" placeholder="09:00&#10;12:30&#10;18:00"></textarea></label>
+<label>生效日期（含首日）<input name="start_date" type="date"></label><label>终止日期（含末日）<input name="end_date" type="date"></label>
+<label data-snapshot-only>SDK JPEG 分辨率档<select name="picture_size"><option value="255">跟随码流</option><option value="5">720p</option><option value="9">1080p</option></select></label>
+</div>
+<div class="grid wide" id="history-fields" hidden>
+<label data-snapshot-only>取帧规则<select name="history_kind"><option value="interval">区间内固定间隔</option><option value="times">指定时间点</option></select></label>
+
+<label data-history="interval">录像开始（NVR 本地时间）<input name="history_start" type="datetime-local" step="1" data-time-wheel></label>
+<label data-history="interval">录像范围结束<input name="history_end" type="datetime-local" step="1" data-time-wheel></label>
+<div data-history="interval" class="wide actions"><button type="button" class="range-open" data-range-start="history_start" data-range-end="history_end" data-range-title="历史回放时间段">日历选段</button></div>
+<label data-history="interval">固定间隔（秒）<input name="history_interval_seconds" type="number" value="60" min="1" max="86400"></label>
+<label data-history="times" class="wide" hidden>回放时间点（每行一个，NVR 本地时间）<textarea name="history_times" placeholder="2026-12-10 09:00:00&#10;2026-12-10 09:05:00"></textarea></label>
+<p class="wide" data-snapshot-only>每通道最多 300 个时间点，跨度最长 24 小时。回放 JPEG 默认使用解码出的原始分辨率。</p>
+</div>
+<label id="plan-stream">码流<select name="stream_type"><option value="0">主码流</option><option value="1">子码流</option><option value="2">三码流</option></select></label>
+<label data-snapshot-only>JPEG 质量<select name="jpeg_quality"><option value="0">最好</option><option value="1" selected>较好</option><option value="2">一般</option></select></label>
+<div><label class="check"><input name="enabled" type="checkbox" checked> 启用（回放计划保存后自动执行一次）</label><label class="check"><input name="upload" type="checkbox"> 同时上传 OSS / S3</label></div>
+<div class="wide actions"><button class="primary">保存计划</button><button type="button" data-close="plan-dialog">取消</button></div>
+</form></dialog>
+
+<dialog id="time-wheel-dialog" aria-labelledby="time-wheel-title">
+<div class="head"><h2 id="time-wheel-title">选择时间</h2><button type="button" id="time-wheel-cancel">取消</button></div>
+<div id="time-wheel-date-row" class="time-date-row"><label>日期<input id="time-wheel-date" type="date" required></label><button type="button" id="time-wheel-calendar">打开日历</button></div>
+<div class="time-wheel-columns" id="time-wheel-columns"></div>
+<label id="time-wheel-ms-row" hidden>毫秒（可选）<input id="time-wheel-ms" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="0"></label>
+<p id="time-wheel-error" role="alert"></p>
+<div class="actions"><button type="button" id="time-wheel-now">本机当前时间</button><button type="button" id="time-wheel-clear">清空</button><button type="button" id="time-wheel-confirm" class="primary">确定</button></div>
+</dialog>
+<dialog id="range-picker-dialog" aria-labelledby="range-picker-title">
+<div class="head"><h2 id="range-picker-title">选择录像时间段</h2><button type="button" id="range-cancel">取消</button></div>
+<div class="range-layout">
+<div class="range-shortcuts" id="range-shortcuts"></div>
+<div class="range-main">
+<div class="range-fields"><label>开始<input id="range-start" type="datetime-local" step="1"></label><span class="range-arrow" aria-hidden="true">›</span><label>结束<input id="range-end" type="datetime-local" step="1"></label></div>
+<div class="range-cal-head"><button type="button" id="range-prev" aria-label="上两个月">«</button><button type="button" id="range-prev-one" aria-label="上个月">‹</button><span>点日期选起止</span><button type="button" id="range-next-one" aria-label="下个月">›</button><button type="button" id="range-next" aria-label="下两个月">»</button></div>
+<div class="range-months" id="range-months"></div>
+<p id="range-error" role="alert"></p>
+<div class="actions range-actions"><span id="range-hint" class="muted">点击日期选择开始时间，再点一次选择结束时间</span><button type="button" id="range-clear">清空</button><button type="button" id="range-confirm" class="primary">确定</button></div>
+</div>
+</div>
+</dialog>
+<dialog id="preview-dialog"><div class="head"><h2>截图预览</h2><button data-close="preview-dialog">关闭</button></div><img id="preview" alt="抓图预览"><a id="download" class="button" download="snapshot.jpg">下载 JPEG</a></dialog>
+<div id="toast" role="status" hidden></div></body></html>

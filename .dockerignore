@@ -1,0 +1,17 @@
+# 构建上下文瘦身: demo/doc 体积大且构建不需要
+.git
+.gitignore
+.env
+.env.*
+build/
+data/
+download/
+log/
+*.md
+docker-compose.yml
+third_party/demo/
+third_party/doc/
+third_party/动态库加载说明.txt
+.vs/
+.idea/
+*.user

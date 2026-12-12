@@ -1,0 +1,42 @@
+{
+  "http": {
+    "host": "127.0.0.1",
+    "port": 8300,
+    "threads": 4,
+    "logLevel": "INFO",
+    "webRoot": "./web"
+  },
+  "sdk": {
+    "libDir": "./sdklib",
+    "logDir": "./log/sdk",
+    "logLevel": 3,
+    "connectTimeoutMs": 5000,
+    "recvTimeoutMs": 10000,
+    "reconnectIntervalMs": 10000
+  },
+  "snapshot": {
+    "workers": 32,
+    "maxCachedDevices": 128,
+    "requestTimeoutSeconds": 240,
+    "maxQueued": 1024,
+    "perDeviceQueued": 64,
+    "idleSeconds": 300,
+    "queueTimeoutSeconds": 180,
+    "imageMemoryMiB": 512
+  },
+  "recordSearch": {
+    "maxConcurrency": 4,
+    "maxQueued": 64
+  },
+  "download": {
+    "outputDir": "./download",
+    "maxConcurrency": 2,
+    "maxPendingTasks": 100,
+    "pollIntervalMs": 1000,
+    "precheck": true,
+    "taskTtlSeconds": 86400,
+    "maxDownloadSeconds": 14400,
+    "maxRangeHours": 0,
+    "taskHistoryMax": 500
+  }
+}
