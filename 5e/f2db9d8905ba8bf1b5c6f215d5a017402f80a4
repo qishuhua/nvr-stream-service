@@ -1,0 +1,20 @@
+src/web/WebAuth.cc
+  h_4ba6e213f37271 19-20
+web/dashboard/dashboard.css
+  h_4ba6e213f37271 34-62
+web/dashboard/index.html
+  h_4ba6e213f37271 5,88-89,139,158-170
+web/dashboard/range-picker.js
+  h_4ba6e213f37271 1-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "5ef2db9d8905ba8bf1b5c6f215d5a017402f80a4",
+  "prompts": {},
+  "humans": {
+    "h_4ba6e213f37271": {
+      "author": "henry.qi <heny.qi@jtexpress.com>"
+    }
+  }
+}
