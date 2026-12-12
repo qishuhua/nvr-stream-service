@@ -1,0 +1,14 @@
+web/dashboard/index.html
+  h_4ba6e213f37271 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "77fed8ebaa1abc4e424025c42255754684bf687a",
+  "prompts": {},
+  "humans": {
+    "h_4ba6e213f37271": {
+      "author": "henry.qi <heny.qi@jtexpress.com>"
+    }
+  }
+}
